@@ -1,0 +1,155 @@
+***Heart Disease Prediction using Machine Learning***
+📌 Project Overview
+
+Heart disease is one of the leading causes of death worldwide. Early prediction can help in timely medical intervention and reduce risks.
+This project uses Machine Learning algorithms to predict whether a patient is likely to have heart disease based on clinical parameters.
+
+The system is built using Python and Scikit-Learn and compares the performance of Logistic Regression and Random Forest models.
+
+🎯 Objectives
+
+Analyze patient health data
+
+Train and evaluate machine learning models
+
+Compare model performance
+
+Predict heart disease for new patient inputs
+
+🗂 Dataset
+
+Dataset: heart.csv
+
+Source: UCI Machine Learning Repository
+
+Target column: target
+
+1 → Heart disease detected
+
+0 → No heart disease
+
+Features Used
+
+Age
+
+Sex
+
+Chest pain type (cp)
+
+Resting blood pressure (trestbps)
+
+Cholesterol (chol)
+
+Fasting blood sugar (fbs)
+
+Resting ECG (restecg)
+
+Maximum heart rate achieved (thalach)
+
+Exercise induced angina (exang)
+
+Oldpeak
+
+Slope
+
+Number of major vessels (ca)
+
+Thalassemia (thal)
+
+🛠 Technologies Used
+
+Python
+
+Pandas
+
+NumPy
+
+Matplotlib
+
+Seaborn
+
+Scikit-Learn
+
+🔍 Machine Learning Models
+
+Logistic Regression
+
+Random Forest Classifier
+
+⚙️ Project Workflow
+
+Load and explore the dataset
+
+Check for missing values
+
+Split features and target variable
+
+Perform train-test split
+
+Apply feature scaling using StandardScaler
+
+Train machine learning models
+
+Evaluate models using:
+
+Accuracy
+
+Confusion Matrix
+
+Classification Report
+
+Compare model performance
+
+Predict heart disease for new patient data
+
+📊 Model Evaluation
+
+Evaluation Metrics:
+
+Accuracy Score
+
+Precision, Recall, F1-Score
+
+Confusion Matrix Visualization
+
+The Random Forest model achieved higher accuracy compared to Logistic Regression.
+
+🧪 Sample Prediction
+sample_data = [[52, 1, 0, 125, 212, 0, 1, 168, 0, 1.0, 2, 0, 2]]
+
+
+Output:
+
+⚠️ Heart Disease Detected
+OR
+
+✅ No Heart Disease Detected
+
+📁 Project Structure
+Heart-Disease-Prediction/
+│
+├── heart.csv
+├── heart_disease_prediction.py
+├── README.md
+└── requirements.txt
+
+🚀 Future Improvements
+
+Add Exploratory Data Analysis (EDA)
+
+Implement cross-validation
+
+Save trained model using Pickle
+
+Build a web application using Streamlit or Flask
+
+Deploy the project on cloud platforms
+
+👨‍💻 Author
+
+K.Gayathri
+Machine Learning Enthusiast
+
+⭐ Conclusion
+
+This project demonstrates an end-to-end machine learning pipeline including data preprocessing, model training, evaluation, and prediction. It is suitable for academic learning, practice, and resume projects.
